@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gigatrirefinery.github.io/robrun-mod-menu-in-game-overlay-toggleable-pa/sitemap.xml
